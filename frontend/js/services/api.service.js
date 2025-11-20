@@ -9,9 +9,13 @@ angular.module('gradeBookApp')
         var API_BASE = 'https://gradebook-app.onrender.com/api';
 
         // Only use localhost if we're actually on localhost
+// Use localhost only during local development
         if (currentHost === 'localhost' || currentHost === '127.0.0.1') {
-            API_BASE = 'http://localhost:3000/api';
+            API_BASE = 'http://localhost:10000/api';   
+        } else {
+            API_BASE = 'https://gradebook-app-p9ar.onrender.com/api';  
         }
+
 
         // Debug logging
         console.log('=== API Service v2 (ABSOLUTE OVERRIDE) ===');
